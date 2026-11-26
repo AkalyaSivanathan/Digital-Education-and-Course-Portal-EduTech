@@ -1,0 +1,21 @@
+.footerbox ul li {
+  list-style-type: none;
+  padding: 10px 5px;
+}
+.footerbox h3 {
+  font-size: 28px;
+  color: #51e2f5;
+}
+
+@media (max-width: 768) {
+  footer {
+    display: block;
+    padding: 60px 0;
+  }
+  .footerbox {
+    width: inherit;
+  }
+  .footerbox p {
+    text-align: justify;
+  }
+}

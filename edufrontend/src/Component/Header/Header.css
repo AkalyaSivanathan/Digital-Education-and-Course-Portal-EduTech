@@ -1,0 +1,67 @@
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: aliceblue;
+  box-shadow:
+    rgba(17, 17, 26, 0.05) 0px 1px 0px,
+    rgba(17, 17, 26, 0.1) 0px 0px 8px;
+}
+.navbar img {
+  width: 75px;
+  padding: 10px;
+}
+.navbar.logo i {
+  font-size: 36px;
+  padding: 10px;
+  display: none;
+}
+.navbar .menus ul li {
+  list-style-type: none;
+  display: inline-block;
+  padding: 30px;
+}
+.navbar .menus ul li:hover {
+  background-color: mediumorchid;
+  transition: all 0.5s ease-in-out;
+}
+.navbar .menus a {
+  text-decoration: none;
+  color: mediumpurple;
+  font-weight: 600;
+}
+.navbar .menus ul li:hover a {
+  color: #fff;
+}
+/* .getStart button {
+  background-color: #5fcf80;
+  color: #fff;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  padding: 20px;
+} */
+@media (min-width: 320px) and (max-width: 480px) {
+  .navbar {
+    display: block;
+  }
+  .navbar .logo i {
+    display: block;
+    position: relative;
+  }
+  .navbar .logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0;
+  }
+  .navbar .menus ul li {
+    display: block;
+  }
+
+  .navbar .menus {
+    background-color: antiquewhite;
+    position: absolute;
+    width: 100%;
+  }
+}

@@ -1,0 +1,252 @@
+.hero {
+  background-image: url("../../../Assect/hero-bg\ \(1\).jpg");
+  background-repeat: no-repeat;
+  background-position: auto;
+  min-height: calc(100vh - 68px);
+  background-size: cover;
+  background-attachment: fixed;
+  padding: 60px 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero .herocontent {
+  width: 100%;
+  /* padding-right: calc(var(--bs-gutter-x) * 0.5);
+  padding-left: calc(var(--bs-gutter-x) * 0.5); */
+  padding: 10px;
+  margin: 20px;
+  /* display: flex;
+    justify-content: center;
+    align-items: center; */
+}
+.hero .herocontent h1 {
+  font-size: 32px;
+  width: 100%;
+  margin: 10px;
+  padding: 20px;
+  font-family: var(--heading-font);
+  text-align: center;
+}
+.hero .herocontent p {
+  font-family: var(--heading-font);
+  font-size: 32px;
+  color: var(--heading-color);
+  width: 100%;
+  margin: 20px;
+  margin-top: 10px;
+  text-align: center;
+}
+.hero .herocontent Button {
+  margin: 600px;
+  margin-top: 10px;
+}
+.homeabout {
+  padding: 60px 40px;
+  background-color: aliceblue;
+  gap: 50px;
+  display: grid;
+  grid-template-columns: 600px 600px;
+  justify-content: center;
+  align-content: center;
+}
+.homeabout .aboutcontent {
+  padding: 30px 20px;
+  margin: 10px 0px;
+}
+.aboutcontent h1 {
+  padding: 10px;
+  font-size: 38px;
+}
+.aboutcontent p {
+  padding: 10px;
+}
+.aboutcontent ul li {
+  list-style-type: none;
+  padding: 10px 10px;
+}
+.aboutcontent ul li span {
+  color: green;
+  font-size: 28px;
+  margin: 0 10px;
+}
+.aboutimg {
+  padding: 20px;
+  margin: 10px 0;
+}
+.aboutimg img {
+  width: 100%;
+}
+
+.homecounting {
+  padding: 60px 40px;
+  background-color: #d2caca;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+}
+.homecounting h2 {
+  color: lch(40.66% 66.79 356.92);
+  font-size: 38px;
+}
+.countingauto {
+  padding-inline: 100px;
+}
+.homeproduuct {
+  background-color: aliceblue;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  gap: 10px;
+  width: 100%;
+  height: 230px;
+}
+.productauto {
+  padding: 30px 10px;
+  width: 100%;
+  margin: 20px;
+}
+.contactright {
+  font-style: italic;
+  font-size: medium;
+  padding: 10px 20px;
+  width: 100%;
+}
+.contactright h2 {
+  font-size: 38px;
+  padding: 20px;
+}
+.contactright .feilds {
+  padding: 10px 20px;
+  margin: 10px 10px;
+}
+.contactright .feilds input {
+  width: 100%;
+}
+.contactleft .contactright {
+  width: 600px;
+  background-color: bisque;
+}
+.homecontact {
+  padding: 60px 30px;
+  background-color: aliceblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.contactleft {
+  width: 600px;
+}
+.contactright {
+  width: 600px;
+}
+.contactinfo {
+  padding: 20px 20px;
+  margin: 20px 20px;
+  background-color: #fff;
+}
+.contactright h2 {
+  font-size: 28px;
+  padding: 10px;
+}
+.contactright .feilds {
+  padding: 10px 5px;
+  margin: 5px 0;
+}
+.contactright .feilds input {
+  width: 100%;
+  padding: 10px 5px;
+  outline: none;
+}
+.contactright .feilds p {
+  padding: 5px;
+  font-size: 12px;
+  color: red;
+}
+.course-section {
+  width: 100%;
+  padding: 30px 0;
+}
+
+.course-section .container {
+  width: 92%;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.course-box {
+  height: 92px;
+  border: 1px solid #e5e5e5;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 25px;
+  box-sizing: border-box;
+}
+
+.course-icon {
+  font-size: 36px;
+  margin-right: 15px;
+}
+
+.course-box h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+@media (min-width: 320px) and (max-width) {
+  .hero {
+    display: block;
+  }
+
+  .homeabout {
+    display: block;
+    padding: 60px 0;
+  }
+  .aboutcontent h1 {
+    font-size: 28px;
+  }
+  .countingauto {
+    display: block;
+    width: inherit;
+  }
+  .homecounting {
+    padding: 60px 0;
+  }
+  .homecontact {
+    padding: 60px 0;
+    display: block;
+  }
+  .contactleft,
+  .contactright {
+    width: inherit;
+  }
+  .course-section .container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .course-section .container {
+    width: 90%;
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .course-box {
+    height: 80px;
+    padding: 0 18px;
+  }
+
+  .course-icon {
+    font-size: 30px;
+    margin-right: 12px;
+  }
+
+  .course-box h3 {
+    font-size: 17px;
+  }
+}
